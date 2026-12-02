@@ -19,10 +19,10 @@
 
 Name:		trinity-%{tde_pkg}
 Version:	14.1.6
-Release:	1
+Release:	2
 Summary:	Personal finance manager for TDE
 Group:		Applications/Utilities
-URL:		http://www.trinitydesktop.org/
+URL:		https://www.trinitydesktop.org/
 
 License:	GPLv2+
 
